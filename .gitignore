@@ -1,0 +1,5 @@
+# Release binaries are attached directly to GitHub Releases rather than committed into git history.
+*.apk
+*.idsig
+dist/
+.DS_Store
